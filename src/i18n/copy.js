@@ -4,7 +4,7 @@ export const LANGS = [
   { id: "tr", native: "TR", name: "Türkçe", dir: "ltr" },
 ];
 
-// "Blog" is hidden for now. Add it back after "Projects" when posts are ready.
+// "Blog" is hidden for now. will be back after "Projects" when posts are ready.
 export const NAV_IDS = ["Home", "Skills", "Experience", "Education", "Projects", "About", "Contact"];
 
 export const copy = {

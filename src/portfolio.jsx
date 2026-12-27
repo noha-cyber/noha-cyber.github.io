@@ -1,18 +1,18 @@
 import { useState, useEffect, useRef } from "react";
-import { ARABIC_QUOTE, SKILL_DOMAINS, PROJECTS } from './constants/appConstants';
-import { GeoBg } from "./utils/helpers";
 import HeroSection from "./sections/hero/HeroSection";
+import SkillsSection from "./sections/skills/SkillsSection";
 import ExperienceSection from "./sections/experience/ExperienceSection";
 import EducationSection from "./sections/education/EducationSection";
-import Footer from "./components/footer";
+import ProjectsSection from "./sections/projects/ProjectsSection";
+import BlogSection from "./sections/blog/BlogSection";
+import AboutSection from "./sections/about/AboutSection";
+import ContactSection from "./sections/contact/ContactSection";
 import BeeCursor from "./components/beeCursor";
 import LanguageSelect from "./components/languageSelect";
-import SubscribeForm from "./components/subscribeForm";
 import { useLang } from "./i18n/LanguageContext";
 import { NAV_IDS } from "./i18n/copy";
 
-// The blog section is hidden until the first post is ready. Set to true to show it,
-// and add "Blog" back to NAV_IDS in i18n/copy.js for the menu link.
+// will set it to true once blog section posst ready, and add "Blog" back to NAV_IDS in i18n/copy.js for the menu link.
 const SHOW_BLOG = false;
 
 /* ─── MAIN ───────────────────────────────────────────────── */
@@ -24,7 +24,6 @@ export default function Portfolio() {
     catch { return "dark"; }
   });
   const { t, lang } = useLang();
-  const [projFilter, setProjFilter] = useState("all");
   const [activeSection, setActiveSection] = useState("Home");
   const refs = useRef({});
 
@@ -68,10 +67,6 @@ export default function Portfolio() {
     setMenuOpen(false);
     refs.current[s]?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
-
-  const filteredProjects = projFilter === "all" ? PROJECTS : PROJECTS.filter(p => p.domain === projFilter || p.alsoIn?.includes(projFilter));
-
-  const domainAccent = { mobile: "#54A0D1", web: "#7B9E87", security: "#C8966B", research: "#C8966B", all: "#C8966B" };
 
   /* ─── STYLES ─── */
   const css = `
@@ -278,33 +273,7 @@ export default function Portfolio() {
       <hr className="orn" />
 
       {/* ══ SKILLS ══════════════════════════════════════════ */}
-      <section ref={el => refs.current["Skills"] = el} className="sec" data-section="Skills">
-        <GeoBg opacity={1} />
-        <div className="wrap">
-          <div className="lbl">{t("skills.label")}</div>
-          <h2 className="h2">{t("skills.title")}</h2>
-
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 260px), 1fr))", gap: 18 }}>
-            {SKILL_DOMAINS.map((d, i) => (
-              <DomainCard
-                key={d.id}
-                domain={{ ...d, label: t(`skills.domains.${d.id}.label`), tagline: t(`skills.domains.${d.id}.tagline`) }}
-                index={i}
-              />
-            ))}
-          </div>
-
-          {/* Tech strip */}
-          <div style={{ marginTop: 48, padding: "20px 28px", border: "1px solid var(--border)", display: "flex", flexWrap: "wrap", gap: 10, alignItems: "center" }}>
-            <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "var(--fs-ui)", color: "var(--gold-dim)", letterSpacing: ".2em", marginRight: 8 }}>{t("skills.languages")}</span>
-            {["Dart", "JavaScript", "TypeScript", "Python", "Java", "C", "PHP", "Bash", "SQL", "MATLAB"].map(t => (
-              <span key={t} className="tag">{t} </span>
-            ))}
-          </div>
-
-
-        </div>
-      </section>
+      <SkillsSection sectionRef={el => refs.current["Skills"] = el} />
 
       <hr className="orn" />
       <ExperienceSection sectionRef={el => refs.current["Experience"] = el} />
@@ -312,240 +281,24 @@ export default function Portfolio() {
       <EducationSection sectionRef={el => refs.current["Education"] = el} />
 
       {/* ══ PROJECTS ════════════════════════════════════════ */}
-      <section ref={el => refs.current["Projects"] = el} className="sec" data-section="Projects">
-        <GeoBg opacity={1} />
-        <div className="wrap">
-          <div className="lbl">{t("projects.label")}</div>
-          <h2 className="h2">{t("projects.title")}</h2>
-
-          {/* Filter tabs */}
-          <div style={{ display: "flex", gap: 8, marginBottom: 40, flexWrap: "wrap" }}>
-            {[
-              { id: "all", label: t("projects.all") },
-              { id: "mobile", label: `📱 ${t("projects.mobile")}` },
-              { id: "web", label: `🌐 ${t("projects.web")}` },
-              { id: "security", label: `🛡 ${t("projects.security")}` },
-              { id: "research", label: `🔬 ${t("projects.research")}` },
-            ].map(f => (
-              <button
-                key={f.id}
-                type="button"
-                className="filter-btn"
-                aria-pressed={projFilter === f.id}
-                onClick={() => setProjFilter(f.id)}
-                style={{
-                  border: `1px solid ${projFilter === f.id ? domainAccent[f.id] : "var(--border-strong)"}`,
-                  background: projFilter === f.id ? `${domainAccent[f.id]}18` : "transparent",
-                  color: projFilter === f.id ? domainAccent[f.id] : "var(--muted)",
-                }}
-              >{f.label}</button>
-            ))}
-          </div>
-
-          <div className="grid2" style={{ gap: 18 }}>
-            {filteredProjects.map((p, i) => {
-              const descs = t("projects.items");
-              const desc = descs && typeof descs === "object" && descs[p.title] ? descs[p.title] : p.desc;
-              return (
-              <ProjectCard
-                key={p.title}
-                project={{ ...p, desc, domainLabels: [p.domain, ...(p.alsoIn || [])].map(d => t(`projects.${d}`)) }}
-                index={i}
-                viewLabel={p.link ? t("projects.view") : t(`projects.${p.noteKey || "privateNote"}`)}
-                openAria={t("projects.openAria", { title: p.title })}
-              />
-              );
-            })}
-          </div>
-
-          <div style={{ marginTop: 36, textAlign: "center" }}>
-            <a href="https://github.com/N-r0bin/" target="_blank" rel="noopener noreferrer" className="btn btn-dim">{t("projects.viewAll")}</a>
-          </div>
-        </div>
-      </section>
+      <ProjectsSection sectionRef={el => refs.current["Projects"] = el} />
 
       <hr className="orn" />
 
       {/* ══ BLOG ════════════════════════════════════════════ */}
       {SHOW_BLOG && (<>
-      <section ref={el => refs.current["Blog"] = el} className="sec" data-section="Blog">
-        <GeoBg opacity={1} />
-        <div className="wrap">
-          <div style={{ textAlign: "center" }}>
-            <div className="lbl">{t("blog.label")}</div>
-            <h2 className="h2">{t("blog.title")}</h2>
-            <p className="sec-lead sec-lead-center">
-              {t("blog.lead")}
-            </p>
-          </div>
-          <div className="desk-panel">
-            <div className="desk-kicker">{t("blog.subscribeTitle")}</div>
-            <p className="desk-note">{t("blog.subscribeLead")}</p>
-            <SubscribeForm />
-            <div className="desk-or">{t("blog.or")}</div>
-            <div className="hero-actions" style={{ justifyContent: "center" }}>
-              <a href="https://www.linkedin.com/in/noha-ali10/" target="_blank" rel="noopener noreferrer" className="btn">{t("blog.follow")}</a>
-            </div>
-          </div>
-        </div>
-      </section>
+        <BlogSection sectionRef={el => refs.current["Blog"] = el} />
 
-      <hr className="orn" />
+        <hr className="orn" />
       </>)}
 
       {/* ══ ABOUT ═══════════════════════════════════════════ */}
-      <section ref={el => refs.current["About"] = el} className="sec" data-section="About">
-        <GeoBg opacity={1} />
-        <div className="wrap">
-          <div className="lbl">{t("about.label")}</div>
-          <h2 className="h2">{t("about.title")}</h2>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 280px), 1fr))", gap: 40, alignItems: "start" }} className="hero-cols">
-            <div>
-              <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-lead)", lineHeight: 1.85, color: "var(--muted-2)", marginBottom: 22 }}>
-                {t("about.p1")}
-              </p>
-              <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-body)", lineHeight: 1.85, color: "var(--muted)", marginBottom: 22 }}>
-                {t("about.p2")}
-              </p>
-              <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-body)", lineHeight: 1.85, color: "var(--muted-3)", fontStyle: "italic", borderInlineStart: "2px solid var(--gold-soft)", paddingInlineStart: 18 }}>
-                {t("about.p3")}
-              </p>
-
-            </div>
-
-            {/* Info panel */}
-            <div style={{ border: "1px solid var(--border-strong)", padding: "30px", position: "relative" }}>
-              <div style={{ position: "absolute", top: -1, left: 20, right: 20, height: 1, background: "linear-gradient(to right, transparent, var(--gold), transparent)" }} />
-              <div style={{ fontFamily: "'Amiri', serif", fontSize: "var(--fs-lead)", color: "var(--arabic)", direction: "rtl", textAlign: "right", marginBottom: 6, lineHeight: 1.9 }}>{ARABIC_QUOTE}</div>
-              <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-small)", fontStyle: "italic", color: "var(--quote)", textAlign: "end", marginBottom: 26 }}>{t("about.quoteCite")}</div>
-              <div style={{ borderTop: "1px solid var(--border)", paddingTop: 22 }}>
-                {[
-                  ["role", t("about.keys.role"), t("about.vals.role")],
-                  ["stack", t("about.keys.stack"), t("about.vals.stack")],
-                  ["security", t("about.keys.security"), t("about.vals.security")],
-                  ["interests", t("about.keys.interests"), t("about.vals.interests")],
-                  ["github", t("about.keys.github"), t("about.vals.github")],
-                ].map(([id, k, v]) => (
-                  <div key={id} style={{ display: "flex", justifyContent: "space-between", gap: 12, marginBottom: 13, borderBottom: "1px solid var(--border)", paddingBottom: 13 }}>
-                    <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "var(--fs-label)", color: "var(--gold-dim)", letterSpacing: ".12em" }}>{k}</span>
-                    <span style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-small)", color: "var(--muted-2)", textAlign: "end" }}>{v}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      <AboutSection sectionRef={el => refs.current["About"] = el} />
 
       <hr className="orn" />
 
       {/* ══ CONTACT ═════════════════════════════════════════ */}
-      <section ref={el => refs.current["Contact"] = el} className="sec" data-section="Contact">
-        <GeoBg opacity={1} />
-        <div className="wrap" style={{ textAlign: "center" }}>
-          <div className="lbl" style={{ textAlign: "center" }}>{t("contact.label")}</div>
-          <h2 className="h2" style={{ textAlign: "center" }}>{t("contact.title")}</h2>
-          <p className="sec-lead" style={{ margin: "0 auto 36px" }}>
-            {t("contact.lead")}
-          </p>
-
-          <div style={{ display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap", marginBottom: 56 }}>
-            <a href="https://www.linkedin.com/in/noha-ali10/" target="_blank" rel="noopener noreferrer" className="btn">LinkedIn ↗</a>
-            <a href="https://github.com/N-r0bin/" target="_blank" rel="noopener noreferrer" className="btn btn-dim">GitHub ↗</a>
-          </div>
-
-          {/* Domain cards as mini summary */}
-          <div style={{ display: "flex", gap: 12, justifyContent: "center", flexWrap: "wrap", marginBottom: 64 }}>
-            {[
-              { id: "mobile", color: "#54A0D1", icon: "📱" },
-              { id: "web", color: "#7B9E87", icon: "🌐" },
-              { id: "soc", color: "#C8966B", icon: "🛡" },
-            ].map(r => (
-              <div key={r.id} style={{ padding: "10px 20px", border: `1px solid ${r.color}40`, color: r.color, fontFamily: "'JetBrains Mono', monospace", fontSize: "var(--fs-label)", letterSpacing: ".1em" }}>
-                {r.icon} {t("contact.openTo")} {t(`contact.roles.${r.id}`)}
-              </div>
-            ))}
-
-          </div>
-        </div>
-        <Footer />
-      </section>
-
-
+      <ContactSection sectionRef={el => refs.current["Contact"] = el} />
     </div>
-  );
-}
-
-/* ─── SUB-COMPONENTS ─────────────────────────────────────── */
-function DomainCard({ domain, index }) {
-  const [hov, setHov] = useState(false);
-  return (
-    <div
-      onMouseEnter={() => setHov(true)}
-      onMouseLeave={() => setHov(false)}
-      style={{
-        border: `1px solid ${hov ? domain.accent : "var(--border)"}`,
-        padding: "28px 24px", transition: "all .4s",
-        background: hov ? `${domain.accent}0c` : "transparent",
-        position: "relative", animation: `up .6s ease ${index * .12}s both`,
-      }}
-    >
-      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: hov ? `linear-gradient(to right, transparent, ${domain.accent}, transparent)` : "transparent", transition: "background .4s" }} />
-      <div style={{ position: "absolute", top: 10, insetInlineEnd: 10, width: 18, height: 18, borderTop: `1px solid ${domain.accent}40`, borderInlineEnd: `1px solid ${domain.accent}40` }} />
-      <div style={{ fontSize: "clamp(1.35rem, 1.25rem + .25vw, 1.6rem)", marginBottom: 10 }}>{domain.icon}</div>
-      <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "var(--fs-card)", color: domain.accent, marginBottom: 6, fontWeight: 600 }}>{domain.label}</div>
-      <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-small)", color: "var(--muted-3)", fontStyle: "italic", marginBottom: 18 }}>{domain.tagline}</div>
-      <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
-        {domain.skills.map(s => (
-          <span key={s} style={{ fontSize: "var(--fs-micro)", padding: "4px 9px", background: `${domain.accent}10`, border: `1px solid ${domain.accent}28`, color: "var(--chip)", fontFamily: "'JetBrains Mono', monospace", letterSpacing: ".06em" }}>{s}</span>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-function ProjectCard({ project, index, viewLabel, openAria }) {
-  const [hov, setHov] = useState(false);
-  const hasLink = Boolean(project.link);
-  const Card = hasLink ? "a" : "div";
-  const linkProps = hasLink
-    ? { href: project.link, target: "_blank", rel: "noopener noreferrer", "aria-label": openAria }
-    : {};
-  return (
-    <Card
-      {...linkProps}
-      className="project-card"
-      onMouseEnter={() => setHov(true)}
-      onMouseLeave={() => setHov(false)}
-      style={{
-        border: `1px solid ${hov ? project.accent + "80" : "var(--border)"}`,
-        padding: "26px 22px", transition: "all .4s",
-        background: hov ? `${project.accent}08` : "transparent",
-        position: "relative", animation: `up .55s ease ${index * .1}s both`,
-        ...(hasLink ? {} : { cursor: "default" }),
-      }}
-    >
-      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 2, background: hov ? `linear-gradient(to right, transparent, ${project.accent}, transparent)` : "transparent", transition: "background .4s" }} />
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", marginBottom: 14 }}>
-        <span style={{ fontSize: "clamp(1.25rem, 1.15rem + .25vw, 1.5rem)" }}>{project.icon}</span>
-        <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "flex-end", gap: 6 }}>
-          {project.domainLabels.map(label => (
-        <span key={label} className="project-domain" style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "var(--fs-micro)", padding: "3px 8px", border: `1px solid ${project.accent}40`, color: project.accent, letterSpacing: ".1em", textTransform: "uppercase" }}>
-          {label}
-        </span>
-          ))}
-        </div>
-      </div>
-      <div style={{ fontFamily: "'Playfair Display', serif", fontSize: "var(--fs-card)", color: "var(--heading)", marginBottom: 10, fontWeight: 600, textAlign: "start" }}>{project.title}</div>
-      <p style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-body)", color: "var(--muted)", lineHeight: 1.7, marginBottom: 18, textAlign: "start", flex: 1 }}>{project.desc}</p>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 10, marginTop: "auto" }}>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 5 }}>
-          {project.tags.map(t => <span key={t} className="tag">{t}</span>)}
-        </div>
-        <span className="project-view" style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: "var(--fs-label)", color: project.accent, letterSpacing: ".1em" }}>
-          {viewLabel}
-        </span>
-      </div>
-    </Card>
   );
 }
