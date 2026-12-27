@@ -1,5 +1,4 @@
 export const ARABIC_QUOTE = "وَأَحْسِنُوٓا۟ ۛ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ";
-export const ARABIC_TRANS = "And do good — indeed, Allah loves the doers of good.";
 export const NAV = ["Home", "Skills", "Experience", "Education", "Projects", "Blog", "About", "Contact"];
 
 

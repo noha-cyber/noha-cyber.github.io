@@ -211,7 +211,6 @@ export default function Portfolio() {
   `;
 
   return (
-    //#413728 , 0D0B08 ,012339, 263640, 
     <div style={{ background: "var(--bg)", color: "var(--text)", minHeight: "100vh", textAlign: "start" }}>
       <style>{css}</style>
       <BeeCursor />
