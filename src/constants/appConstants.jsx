@@ -99,6 +99,15 @@ export const PROJECTS = [
     accent: "#7B9E87",
   },
   {
+    title: "Pangea: Multilingual Web Chat",
+    desc: "Led a student team building a real-time chat app with Django, and implemented the client-server communication over WebSockets. Google Translate is built in, so people can read the chat in 11 languages.",
+    tags: ["Python", "Django", "WebSockets", "Team Lead"],
+    domain: "web",
+    icon: "💬",
+    link: "https://github.com/N-r0bin/Pangea",
+    accent: "#7B9E87",
+  },
+  {
     title: "Blood Buddy",
     desc: "Mobile blood donation platform built with Flutter & MySQL, connecting donors to those in need in real time.",
     tags: ["Flutter", "Dart", "MySQL", "Mobile"],

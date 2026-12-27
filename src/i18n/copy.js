@@ -146,6 +146,7 @@ export const copy = {
         "Beam Management in 5G NR": "MATLAB course project on machine-learning beam selection for 5G mmWave: three neural network and ensemble approaches compared against the MathWorks baseline.",
         "Encrypted Traffic Analysis: Tor & VPN Detection": "Built a machine learning model (Random Forest + XGBoost) that spots Tor and VPN traffic from flow metadata alone, without reading the encrypted content. Useful where company policy blocks them.",
         "Healthcare Network Attack Detection": "Deep learning course project. A neural network (MLP) that detects attacks in healthcare network data, outperforming logistic regression and random forest on unseen test data.",
+        "Pangea: Multilingual Web Chat": "Led a student team building a real-time chat app with Django, and implemented the client-server communication over WebSockets. Google Translate is built in, so people can read the chat in 11 languages.",
       },
     },
     blog: {
@@ -342,6 +343,7 @@ export const copy = {
         "Beam Management in 5G NR": "مشروع مقرر دراسي بـ MATLAB لاختيار الحزم في شبكات 5G mmWave باستخدام تعلّم الآلة، يقارن ثلاثة أساليب من الشبكات العصبية والنماذج التجميعية بالنموذج المرجعي من MathWorks.",
         "Encrypted Traffic Analysis: Tor & VPN Detection": "نموذج تعلّم آلي (Random Forest + XGBoost) طوّرته لرصد حركة Tor و VPN من بيانات التدفق الوصفية فقط، دون قراءة المحتوى المشفّر. مفيد حين تمنع سياسة الشركة استخدامهما.",
         "Healthcare Network Attack Detection": "مشروع دراسي في التعلّم العميق (Deep Learning). شبكة عصبية (MLP) تكشف الهجمات في بيانات شبكات الرعاية الصحية، وتفوّقت على الانحدار اللوجستي والغابة العشوائية على بيانات اختبار جديدة.",
+        "Pangea: Multilingual Web Chat": "قدتُ فريقًا طلابيًا لبناء تطبيق محادثة فورية بـ Django، مع تنفيذ الاتصال بين العميل والخادم عبر WebSockets. يتضمن أداة Google Translate لقراءة المحادثة بـ 11 لغة.",
       },
     },
     blog: {
@@ -538,6 +540,7 @@ export const copy = {
         "Beam Management in 5G NR": "5G mmWave için makine öğrenmesiyle hüzme (beam) seçimi üzerine MATLAB ders projesi; sinir ağı ve topluluk tabanlı üç yaklaşım, MathWorks referans modeliyle karşılaştırılıyor.",
         "Encrypted Traffic Analysis: Tor & VPN Detection": "Şifreli içeriği okumadan, yalnızca akış meta verilerinden Tor ve VPN trafiğini tespit eden bir makine öğrenmesi modeli (Random Forest + XGBoost) geliştirdim. Şirket politikasının bunları yasakladığı ortamlarda kullanışlıdır.",
         "Healthcare Network Attack Detection": "Derin öğrenme (Deep Learning) ders projesi. Sağlık ağı verilerindeki saldırıları tespit eden, yeni test verilerinde lojistik regresyon ve rastgele ormandan daha iyi sonuç veren bir sinir ağı (MLP).",
+        "Pangea: Multilingual Web Chat": "Django ile gerçek zamanlı bir sohbet uygulaması geliştiren öğrenci ekibine liderlik ettim; istemci-sunucu iletişimini WebSockets üzerinden gerçekleştirdik. Yerleşik Google Translate sayesinde sohbet 11 dilde okunabiliyor.",
       },
     },
     blog: {
