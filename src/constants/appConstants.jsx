@@ -32,9 +32,9 @@ export const SKILL_DOMAINS = [
 export const PROJECTS = [
   {
     // Private repo: no link on purpose. The card shows projects.privateNote instead.
-    title: "Encrypted Traffic Intrusion Detection",
-    desc: "Research project on detecting intrusions in encrypted network traffic.",
-    tags: ["Intrusion Detection", "Network Security"],
+    title: "Encrypted Traffic Analysis: Tor & VPN Detection",
+    desc: "Built a machine learning model (Random Forest + XGBoost) that spots Tor and VPN traffic from flow metadata alone, without reading the encrypted content. Useful where company policy blocks them.",
+    tags: ["Python", "XGBoost", "SHAP", "Network Security"],
     domain: "security",
     alsoIn: ["research"], // also listed under the Research & Dev tab
     icon: "🔐",
@@ -52,8 +52,8 @@ export const PROJECTS = [
   },
   {
     // Notebook is private for now: no link on purpose. The card shows projects.courseNote instead.
-    title: "Detecting Attacks in Healthcare Network Traffic with a Neural Network",
-    desc: "Deep learning mini-project. An MLP detects attacks in healthcare network data (WUSTL-EHMS-2020), outperforming logistic regression and random forest on the held-out test set after label-leaking columns were removed.",
+    title: "Healthcare Network Attack Detection",
+    desc: "Deep learning course project. A neural network (MLP) that detects attacks in healthcare network data, outperforming logistic regression and random forest on unseen test data.",
     tags: ["Python", "Keras", "Deep Learning", "MLP"],
     domain: "security",
     alsoIn: ["research"],
