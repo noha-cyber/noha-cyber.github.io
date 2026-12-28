@@ -137,8 +137,8 @@ export const copy = {
       viewAll: "View All on GitHub ↗",
       openAria: "Open {title} on GitHub",
       items: {
-        "Blood Buddy": "Mobile blood donation platform built with Flutter & MySQL, connecting donors to those in need in real time.",
-        "Restaurant App": "Full-featured Flutter restaurant app with menu browsing, ordering flow, and responsive UI.",
+        "Blood Buddy": "Team project for a database course: a blood donation app with separate interfaces for donors and hospitals.",
+        "Restaurant App": "Team project: a restaurant app with menu browsing, ordering and Google Maps integration.",
         "Flight Search App": "React-powered flight search interface with live filtering, dynamic results, and clean component architecture.",
         "Spring Boot CRUD Auth": "Secure backend with authentication, role-based authorization, and full CRUD operations, built with Spring Boot.",
         "Security Reports": "Documented real-world attack scenarios: DDoS, phishing, and web-based exploits, structured as professional SOC incident reports.",
@@ -335,8 +335,8 @@ export const copy = {
       viewAll: "عرض الكل على GitHub ↗",
       openAria: "فتح {title} على GitHub",
       items: {
-        "Blood Buddy": "تطبيق جوال للتبرع بالدم مبني بـ Flutter و MySQL، يربط المتبرعين بالمحتاجين لحظيًا.",
-        "Restaurant App": "تطبيق مطعم متكامل بـ Flutter، يشمل تصفّح قائمة الطعام والطلب بواجهة متجاوبة.",
+        "Blood Buddy": "مشروع جماعي لمقرر قواعد البيانات: تطبيق للتبرع بالدم بواجهتين منفصلتين للمتبرعين والمستشفيات.",
+        "Restaurant App": "مشروع جماعي: تطبيق مطعم يشمل تصفّح قائمة الطعام والطلب والربط مع خرائط Google.",
         "Flight Search App": "واجهة للبحث عن رحلات الطيران بـ React، مع تصفية فورية ونتائج ديناميكية وبنية مكوّنات منظمة.",
         "Spring Boot CRUD Auth": "واجهة خلفية آمنة بـ Spring Boot، تشمل المصادقة والصلاحيات حسب الدور وعمليات CRUD كاملة.",
         "Security Reports": "توثيق سيناريوهات هجوم واقعية، مثل حجب الخدمة (DDoS) والتصيّد الاحتيالي واستغلال ثغرات الويب، في صورة تقارير حوادث أمنية احترافية.",
@@ -533,8 +533,8 @@ export const copy = {
       viewAll: "Tümünü GitHub’da Gör ↗",
       openAria: "{title} projesini GitHub’da aç",
       items: {
-        "Blood Buddy": "Flutter ve MySQL ile geliştirilmiş mobil kan bağışı platformu; bağışçıları ihtiyaç sahiplerine gerçek zamanlı bağlar.",
-        "Restaurant App": "Menü gezintisi, sipariş akışı ve duyarlı arayüzle tam özellikli Flutter restoran uygulaması.",
+        "Blood Buddy": "Veritabanı dersi için ekip projesi: bağışçılar ve hastaneler için ayrı arayüzlere sahip kan bağışı uygulaması.",
+        "Restaurant App": "Ekip projesi: menü gezintisi, sipariş ve Google Haritalar entegrasyonu olan restoran uygulaması.",
         "Flight Search App": "Canlı filtreleme, dinamik sonuçlar ve temiz bileşen mimarisiyle React tabanlı uçuş arama arayüzü.",
         "Spring Boot CRUD Auth": "Kimlik doğrulama, role dayalı yetkilendirme ve tam CRUD işlemleriyle güvenli arka uç, Spring Boot ile.",
         "Security Reports": "DDoS, oltalama ve web tabanlı istismarlar gibi gerçek saldırı senaryolarının profesyonel SOC olay raporları olarak belgelenmesi.",

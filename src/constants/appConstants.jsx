@@ -110,7 +110,7 @@ export const PROJECTS = [
   },
   {
     title: "Blood Buddy",
-    desc: "Mobile blood donation platform built with Flutter & MySQL, connecting donors to those in need in real time.",
+    desc: "Team project for a database course: a blood donation app with separate interfaces for donors and hospitals.",
     tags: ["Flutter", "Dart", "MySQL", "Mobile"],
     domain: "mobile",
     icon: "🩸",
@@ -119,7 +119,7 @@ export const PROJECTS = [
   },
   {
     title: "Restaurant App",
-    desc: "Full-featured Flutter restaurant app with menu browsing, ordering flow, and responsive UI.",
+    desc: "Team project: a restaurant app with menu browsing, ordering and Google Maps integration.",
     tags: ["Flutter", "Dart", "UI/UX"],
     domain: "mobile",
     icon: "🍽",
