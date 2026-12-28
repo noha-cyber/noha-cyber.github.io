@@ -101,7 +101,7 @@ export default function Portfolio() {
     hr.orn{border:none;border-top:1px solid var(--border);position:relative}
     hr.orn::after{content:'◆';position:absolute;left:50%;transform:translateX(-50%) translateY(-50%);color:var(--gold);font-size:var(--fs-micro);background:var(--bg);padding:0 10px}
     .hero-inner{padding-top:clamp(96px,11vw,120px);padding-bottom:clamp(28px,5vw,64px)}
-    .hero-layout{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:clamp(16px,3vw,40px);margin-bottom:clamp(18px,2.4vw,26px)}
+    .hero-layout{margin-bottom:clamp(18px,2.4vw,26px)}
     .hero-pills{display:flex;flex-wrap:nowrap;align-items:center;gap:clamp(2px,.55vw,8px);margin-bottom:clamp(18px,2.5vw,28px);max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;-ms-overflow-style:none}
     .hero-pills::-webkit-scrollbar{width:0;height:0;display:none}
     .hero-lead{font-family:'Cormorant Garamond',serif;font-size:var(--fs-lead);line-height:1.7;color:var(--muted-2);max-width:640px;margin:0 0 32px;font-style:italic}
@@ -135,8 +135,6 @@ export default function Portfolio() {
     .hero-role:hover,.hero-role:focus,.hero-role:focus-visible{color:var(--on-honey);outline:none}
     .hero-role:hover::before,.hero-role:focus::before,.hero-role:focus-visible::before{opacity:1;transform:scale(1)}
     .hero-role-hex{flex-shrink:0;display:block}
-    .hero-quote{text-align:end;max-width:268px;padding-bottom:4px}
-    .quote-rule{width:56px;height:1px;background:linear-gradient(to left, var(--gold), transparent);margin-inline-start:auto;margin-bottom:8px}
     .top-nav{padding:10px clamp(16px,4vw,40px);position:relative}
     .nav-brand{display:flex;align-items:center;gap:12px;cursor:pointer;flex-shrink:0;min-height:44px;background:none;border:none;padding:0;color:inherit}
     .nav-tools{display:flex;align-items:center;gap:6px;margin-inline-start:auto;flex-shrink:0}
@@ -181,7 +179,6 @@ export default function Portfolio() {
     html[lang="ar"] .hero-role{white-space:nowrap;letter-spacing:.02em}
     html[lang="ar"] .brand-title{font-family:'Amiri','Playfair Display',serif;letter-spacing:.02em}
     html[dir="rtl"] .nav-links{justify-content:flex-start}
-    html[dir="rtl"] .quote-rule{margin-inline-start:0;margin-inline-end:auto;transform:scaleX(-1)}
     :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
     @media(min-width:1220px) and (max-width:1439px){.nav-links{gap:4px;flex-wrap:nowrap}.nav-item{letter-spacing:.03em;padding:8px 5px;white-space:nowrap}}
     @media(max-width:1219px){
@@ -193,9 +190,6 @@ export default function Portfolio() {
     @media(max-width:1100px){
       .hero-inner{width:100%;min-width:0}
       .hero-pills{flex-wrap:wrap}
-      .hero-layout{grid-template-columns:1fr}
-      .hero-quote{text-align:start;max-width:none;margin-top:8px}
-      .quote-rule{margin-inline-start:0}
     }
     @media(min-width:640px){.record-head-meta.align-end{margin-inline-start:auto;text-align:end;flex-direction:column;align-items:flex-end;gap:4px}}
     @media(max-width:768px){.sec{padding:48px 0}.hero-cols{flex-direction:column!important;gap:28px!important;grid-template-columns:1fr!important}.record-head-meta{width:100%}.hero-role{padding:6px 8px;gap:4px;font-size:clamp(.72rem,2.7vw,.9rem);min-height:36px}:root{--fs-h1:clamp(2.05rem,1.05rem + 5vw,2.7rem);--fs-h2:clamp(1.55rem,1.15rem + 2.2vw,2.1rem)}}

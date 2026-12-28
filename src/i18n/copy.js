@@ -42,7 +42,6 @@ export const copy = {
         web: "Web Developer",
         soc: "SOC / Blue Team",
       },
-      quoteTrans: "And excel in doing good. Indeed, Allah loves those who excel in doing good.",
     },
     skills: {
       label: "[ skills ]",
@@ -192,6 +191,7 @@ export const copy = {
       label: "[ contact ]",
       title: "Open a Channel",
       lead: "Whether you're hiring for a development or security role, or working on a research idea, I'd love to hear from you.",
+      email: "Email",
       openTo: "Open to",
       roles: {
         mobile: "Mobile Dev Roles",
@@ -239,7 +239,6 @@ export const copy = {
         web: "مطوّرة ويب",
         soc: "مركز العمليات الأمنية / الفريق الأزرق",
       },
-      quoteTrans: "وأحسنوا إن الله يحب المحسنين.",
     },
     skills: {
       label: "[ المهارات ]",
@@ -389,6 +388,7 @@ export const copy = {
       label: "[ تواصل ]",
       title: "لنتواصل",
       lead: "سواء كان الأمر يتعلق بفرصة عمل في التطوير أو الأمن السيبراني، أو بفكرة بحثية، يسعدني تواصلكم.",
+      email: "البريد الإلكتروني",
       openTo: "أبحث عن فرص في",
       roles: {
         mobile: "تطوير تطبيقات الجوال",
@@ -436,7 +436,6 @@ export const copy = {
         web: "Web Geliştirici",
         soc: "SOC / Mavi Takım",
       },
-      quoteTrans: "İşlerinizi iyi yapın. Şüphesiz Allah ihsan sahiplerini sever.",
     },
     skills: {
       label: "[ yetenekler ]",
@@ -586,6 +585,7 @@ export const copy = {
       label: "[ iletişim ]",
       title: "İletişime Geçelim",
       lead: "İster yazılım geliştirme veya siber güvenlik alanında ekip arkadaşı arıyor olun, ister bir araştırma fikri üzerinde çalışıyor olun, sizden haber almaktan memnuniyet duyarım.",
+      email: "E-posta",
       openTo: "İlgilendiğim roller",
       roles: {
         mobile: "Mobil Geliştirme Rolleri",

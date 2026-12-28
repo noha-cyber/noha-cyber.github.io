@@ -1,4 +1,5 @@
 export const ARABIC_QUOTE = "وَأَحْسِنُوٓا۟ ۛ إِنَّ ٱللَّهَ يُحِبُّ ٱلْمُحْسِنِينَ";
+export const EMAIL = "noha10.ali@gmail.com";
 export const NAV = ["Home", "Skills", "Experience", "Education", "Projects", "Blog", "About", "Contact"];
 
 

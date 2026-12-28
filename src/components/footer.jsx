@@ -1,4 +1,4 @@
-import { ARABIC_QUOTE } from "../constants/appConstants";
+import { ARABIC_QUOTE, EMAIL } from "../constants/appConstants";
 import { GeoBg } from "../utils/helpers";
 import { useLang } from "../i18n/LanguageContext";
 
@@ -19,6 +19,28 @@ export default function Footer() {
                 <div style={{ fontFamily: "'Amiri', serif", fontSize: "var(--fs-small)", color: "var(--arabic)", direction: "rtl" }}>
                     {ARABIC_QUOTE}
                 </div>
+
+                <a
+                    href={`mailto:${EMAIL}`}
+                    dir="ltr"
+                    className="footer-link"
+                    style={{
+                        fontFamily: "'JetBrains Mono', monospace",
+                        fontSize: "var(--fs-label)",
+                        color: "var(--muted)",
+                        textDecoration: "none",
+                        transition: "color .3s",
+                        minHeight: 40,
+                        display: "inline-flex",
+                        alignItems: "center",
+                        padding: "6px 8px",
+                        userSelect: "text",
+                    }}
+                    onMouseEnter={e => e.currentTarget.style.color = "var(--gold)"}
+                    onMouseLeave={e => e.currentTarget.style.color = "var(--muted)"}
+                >
+                    {EMAIL}
+                </a>
 
                 <div style={{ display: "flex", gap: 16, flexWrap: "wrap", justifyContent: "center" }}>
                     {["LinkedIn", "GitHub"].map((label, i) => (

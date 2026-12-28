@@ -1,4 +1,3 @@
-import { ARABIC_QUOTE } from "../../constants/appConstants";
 import { GeoBg, Typer } from "../../utils/helpers";
 import { useLang } from "../../i18n/LanguageContext";
 
@@ -21,14 +20,6 @@ export default function HeroSection({ scrollTo, sectionRef }) {
                         <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: "var(--fs-h1)", lineHeight: 1.08, color: "var(--heading)", fontWeight: 400, marginBottom: 0 }}>
                             {t("hero.first")}<br /><span style={{ fontStyle: "italic", color: "var(--gold)" }}>{t("hero.last")}</span>
                         </h1>
-                    </div>
-
-                    <div className="hero-quote" style={{ animation: "fadein 1.6s ease 1s both" }}>
-                        <div className="quote-rule" />
-                        <div style={{ fontFamily: "'Amiri', serif", fontSize: "var(--fs-lead)", color: "var(--arabic)", direction: "rtl", lineHeight: 1.8 }}>{ARABIC_QUOTE}</div>
-                        {lang !== "ar" && (
-                            <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-small)", fontStyle: "italic", color: "var(--quote)" }}>{t("hero.quoteTrans")}</div>
-                        )}
                     </div>
                 </div>
 

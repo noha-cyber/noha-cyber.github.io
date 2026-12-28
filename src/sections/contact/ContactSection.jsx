@@ -1,4 +1,5 @@
 import Footer from "../../components/footer";
+import { EMAIL } from "../../constants/appConstants";
 import { GeoBg } from "../../utils/helpers";
 import { useLang } from "../../i18n/LanguageContext";
 
@@ -16,7 +17,8 @@ export default function ContactSection({ sectionRef }) {
                 </p>
 
                 <div style={{ display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap", marginBottom: 56 }}>
-                    <a href="https://www.linkedin.com/in/noha-ali10/" target="_blank" rel="noopener noreferrer" className="btn">LinkedIn ↗</a>
+                    <a href={`mailto:${EMAIL}`} className="btn">{t("contact.email")}</a>
+                    <a href="https://www.linkedin.com/in/noha-ali10/" target="_blank" rel="noopener noreferrer" className="btn btn-dim">LinkedIn ↗</a>
                     <a href="https://github.com/N-r0bin/" target="_blank" rel="noopener noreferrer" className="btn btn-dim">GitHub ↗</a>
                 </div>
 
