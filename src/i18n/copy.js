@@ -37,6 +37,7 @@ export const copy = {
       lead: "Computer Engineer who builds mobile & web products by day, hunts threats by discipline. Where elegant code meets secure design.",
       viewProjects: "View Projects",
       getInTouch: "Get In Touch",
+      viewCv: "View CV",
       pills: {
         mobile: "Mobile Developer",
         web: "Web Developer",
@@ -234,6 +235,7 @@ export const copy = {
       lead: "مهندسة حاسوب أطوّر تطبيقات الجوال والويب، وأتتبّع التهديدات السيبرانية بمنهجية. هنا تلتقي البرمجة المتقنة بالتصميم الآمن.",
       viewProjects: "عرض المشاريع",
       getInTouch: "تواصل معي",
+      viewCv: "السيرة الذاتية",
       pills: {
         mobile: "مطوّرة تطبيقات الجوال",
         web: "مطوّرة ويب",
@@ -431,6 +433,7 @@ export const copy = {
       lead: "Gündüz mobil ve web ürünleri geliştiren, disiplinle tehdit avlayan bir bilgisayar mühendisi. Zarif kodun güvenli tasarımla buluştuğu yer.",
       viewProjects: "Projeleri Gör",
       getInTouch: "İletişime Geç",
+      viewCv: "Özgeçmiş",
       pills: {
         mobile: "Mobil Geliştirici",
         web: "Web Geliştirici",
