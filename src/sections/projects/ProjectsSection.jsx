@@ -22,10 +22,10 @@ export default function ProjectsSection({ sectionRef }) {
                 <div style={{ display: "flex", gap: 8, marginBottom: 40, flexWrap: "wrap" }}>
                     {[
                         { id: "all", label: t("projects.all") },
-                        { id: "mobile", label: `📱 ${t("projects.mobile")}` },
-                        { id: "web", label: `🌐 ${t("projects.web")}` },
                         { id: "security", label: `🛡 ${t("projects.security")}` },
                         { id: "research", label: `🔬 ${t("projects.research")}` },
+                        { id: "web", label: `🌐 ${t("projects.web")}` },
+                        { id: "mobile", label: `📱 ${t("projects.mobile")}` },
                     ].map(f => (
                         <button
                             key={f.id}

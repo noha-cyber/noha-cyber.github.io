@@ -5,12 +5,12 @@ export const NAV = ["Home", "Skills", "Experience", "Education", "Projects", "Bl
 
 export const SKILL_DOMAINS = [
   {
-    id: "mobile",
-    label: "Mobile Dev",
-    icon: "📱",
-    accent: "#54A0D1",
-    tagline: "Cross-platform apps that feel native",
-    skills: ["Flutter", "Dart", "Firebase", "REST APIs", "State Management (BLoC, GetX, MobX)", "Responsive UI", "Figma UI/UX"],
+    id: "security",
+    label: "Blue Team & AI Security Research",
+    icon: "🛡",
+    accent: "#C8966B",
+    tagline: "Read the logs. Find the threat.",
+    skills: ["SIEM & Log Analysis (Splunk)", "Alert Triage", "Incident Response", "Network Traffic Analysis", "Python Automation", "Wireshark", "Steghide / Forensics", "Linux", "Secure Coding", "OWASP Top 10", "MITRE ATT&CK", "NIST / ISO 27001", "Deep Learning (Keras)"],
   },
   {
     id: "web",
@@ -21,12 +21,12 @@ export const SKILL_DOMAINS = [
     skills: ["React", "Next.js", "JavaScript", "TypeScript", "HTML/CSS", "Responsive Design", "Bootstrap", "WordPress", "REST APIs", "Spring Boot (Java)", "Python/Django", "MySQL", "Postman", "Git/GitHub", "CI/CD"],
   },
   {
-    id: "security",
-    label: "Blue Team & AI Security Research",
-    icon: "🛡",
-    accent: "#C8966B",
-    tagline: "Read the logs. Find the threat.",
-    skills: ["SIEM & Log Analysis (Splunk)", "Alert Triage", "Incident Response", "Network Traffic Analysis", "Python Automation", "Wireshark", "Steghide / Forensics", "Linux", "Secure Coding", "OWASP Top 10", "MITRE ATT&CK", "NIST / ISO 27001", "Deep Learning (Keras)"],
+    id: "mobile",
+    label: "Mobile Dev",
+    icon: "📱",
+    accent: "#54A0D1",
+    tagline: "Cross-platform apps that feel native",
+    skills: ["Flutter", "Dart", "Firebase", "REST APIs", "State Management (BLoC, GetX, MobX)", "Responsive UI", "Figma UI/UX"],
   },
 ];
 

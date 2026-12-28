@@ -181,7 +181,7 @@ export const copy = {
         github: "GitHub",
       },
       vals: {
-        role: "Mobile · Web · Security",
+        role: "Security · Web · Mobile",
         stack: "Flutter, React, TypeScript",
         security: "Blue Team · GRC · AI Security",
         interests: "History, Pattern Recognition",
@@ -379,7 +379,7 @@ export const copy = {
         github: "GitHub",
       },
       vals: {
-        role: "جوال · ويب · أمن",
+        role: "أمن · ويب · جوال",
         stack: "Flutter, React, TypeScript",
         security: "الفريق الأزرق · GRC · أمن الذكاء الاصطناعي",
         interests: "التاريخ، تحليل الأنماط",
@@ -577,7 +577,7 @@ export const copy = {
         github: "GitHub",
       },
       vals: {
-        role: "Mobil · Web · Güvenlik",
+        role: "Güvenlik · Web · Mobil",
         stack: "Flutter, React, TypeScript",
         security: "Mavi Takım · GRC · Yapay Zekâ Güvenliği",
         interests: "Tarih, Örüntü Tanıma",

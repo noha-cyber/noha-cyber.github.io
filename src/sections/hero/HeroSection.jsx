@@ -24,7 +24,7 @@ export default function HeroSection({ scrollTo, sectionRef }) {
                 </div>
 
                 <div className="hero-pills" style={{ animation: "up .8s ease .2s both" }}>
-                    {["mobile", "web", "soc"].map((id) => (
+                    {["soc", "web", "mobile"].map((id) => (
                         <span key={id} className="hero-role" tabIndex={0}>
                             <svg className="hero-role-hex" viewBox="0 0 20 22" width="14" height="15" aria-hidden="true">
                                 <polygon points="10,1.2 18.5,6.2 18.5,15.8 10,20.8 1.5,15.8 1.5,6.2" fill="none" stroke="currentColor" strokeWidth="1.5" />
