@@ -179,6 +179,8 @@ export default function Portfolio() {
     html[lang="ar"] .hero-role{white-space:nowrap;letter-spacing:.02em}
     html[lang="ar"] .brand-title{font-family:'Amiri','Playfair Display',serif;letter-spacing:.02em}
     html[dir="rtl"] .nav-links{justify-content:flex-start}
+    .cite-link{color:inherit;text-decoration:none;display:inline-block;padding:8px 0;transition:color .3s}
+    .cite-link:hover,.cite-link:focus-visible{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
     :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
     @media(min-width:1220px) and (max-width:1439px){.nav-links{gap:4px;flex-wrap:nowrap}.nav-item{letter-spacing:.03em;padding:8px 5px;white-space:nowrap}}
     @media(max-width:1219px){

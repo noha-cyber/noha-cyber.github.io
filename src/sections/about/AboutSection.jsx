@@ -29,7 +29,7 @@ export default function AboutSection({ sectionRef }) {
                     <div style={{ border: "1px solid var(--border-strong)", padding: "30px", position: "relative" }}>
                         <div style={{ position: "absolute", top: -1, left: 20, right: 20, height: 1, background: "linear-gradient(to right, transparent, var(--gold), transparent)" }} />
                         <div style={{ fontFamily: "'Amiri', serif", fontSize: "var(--fs-lead)", color: "var(--arabic)", direction: "rtl", textAlign: "right", marginBottom: 6, lineHeight: 1.9 }}>{ARABIC_QUOTE}</div>
-                        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-small)", fontStyle: "italic", color: "var(--quote)", textAlign: "end", marginBottom: 26 }}>{t("about.quoteCite")}</div>
+                        <div style={{ fontFamily: "'Cormorant Garamond', serif", fontSize: "var(--fs-small)", fontStyle: "italic", color: "var(--quote)", textAlign: "end", marginBottom: 26 }}><a href={t("about.quoteUrl")} target="_blank" rel="noopener noreferrer" className="cite-link">{t("about.quoteCite")} ↗</a></div>
                         <div style={{ borderTop: "1px solid var(--border)", paddingTop: 22 }}>
                             {[
                                 ["role", t("about.keys.role"), t("about.vals.role")],

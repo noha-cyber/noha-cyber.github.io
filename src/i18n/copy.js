@@ -173,6 +173,7 @@ export const copy = {
       p2: "I also love history. Historians find patterns, trace cause and effect, and ask what drove people to act. I bring the same habits to threat analysis.",
       p3: "Open to roles in mobile and web development, SOC, GRC and cybersecurity analysis.",
       quoteCite: "— Quran 2:195",
+      quoteUrl: "https://quran.com/al-baqarah/195",
       keys: {
         role: "Role",
         stack: "Stack",
@@ -371,6 +372,7 @@ export const copy = {
       p2: "وأحب التاريخ أيضًا. يبحث المؤرخون عن الأنماط، ويتتبعون الأسباب والنتائج، ويتساءلون عمّا دفع الناس إلى أفعالهم. وبالعقلية نفسها أتعامل مع تحليل التهديدات.",
       p3: "أبحث عن فرص في تطوير تطبيقات الجوال والويب، ومراكز العمليات الأمنية (SOC)، والحوكمة والمخاطر والامتثال (GRC)، وتحليل الأمن السيبراني.",
       quoteCite: "— القرآن ٢:١٩٥",
+      quoteUrl: "https://quran.com/ar/al-baqarah/195",
       keys: {
         role: "الدور",
         stack: "التقنيات",
@@ -569,6 +571,7 @@ export const copy = {
       p2: "Tarihi de çok seviyorum. Tarihçiler örüntüleri bulur, neden-sonuç ilişkilerini izler ve insanları harekete geçiren şeyi sorgular. Ben de tehdit analizine aynı alışkanlıklarla yaklaşıyorum.",
       p3: "Mobil ve web geliştirme, SOC, GRC ve siber güvenlik analizi alanlarındaki rollere açığım.",
       quoteCite: "— Kur’an 2:195",
+      quoteUrl: "https://quran.com/tr/bakara/195",
       keys: {
         role: "Rol",
         stack: "Teknolojiler",
