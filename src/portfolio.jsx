@@ -114,7 +114,6 @@ export default function Portfolio() {
     .hero-actions .btn:hover::after,.hero-actions .btn:focus-visible::after,.desk-form .btn:hover::after,.desk-form .btn:focus-visible::after{background:linear-gradient(165deg,var(--honey-hi) 0%,var(--honey) 48%,var(--honey-lo) 100%)}
     .desk-form .btn:disabled{opacity:.55;cursor:not-allowed}
     .hero-actions .btn-dim{color:var(--muted)}
-    .hero-actions .btn-icon{padding-inline:20px}
     .desk-panel{max-width:640px;margin:0 auto;padding:clamp(24px,4vw,40px) clamp(18px,3vw,36px);border:1px solid var(--border-strong);position:relative;text-align:center}
     .desk-panel::before{content:"";position:absolute;top:0;left:20px;right:20px;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent)}
     .desk-kicker{font-family:'Playfair Display',serif;font-size:var(--fs-card);color:var(--heading);margin-bottom:8px}
@@ -196,7 +195,7 @@ export default function Portfolio() {
     @media(max-width:768px){.sec{padding:48px 0}.hero-cols{flex-direction:column!important;gap:28px!important;grid-template-columns:1fr!important}.record-head-meta{width:100%}.hero-role{padding:6px 8px;gap:4px;font-size:clamp(.72rem,2.7vw,.9rem);min-height:36px}:root{--fs-h1:clamp(2.05rem,1.05rem + 5vw,2.7rem);--fs-h2:clamp(1.55rem,1.15rem + 2.2vw,2.1rem)}}
     @media(max-width:520px){.top-nav{gap:8px!important}.nav-brand{gap:8px}.brand-subtitle{display:none}.nav-tools{gap:4px}.theme-toggle:not(.lang-toggle),.nav-toggle{min-width:0;padding:0 11px}}
     @media(max-width:350px){.brand-title{display:none}}
-    @media(max-width:480px){.nav-item{letter-spacing:.08em}.hero-inner{padding-top:104px}.hero-role{letter-spacing:.03em}.hero-actions .btn,.desk-form .btn{padding:11px 22px;--hex:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%)}.hero-actions .btn,.hero-actions .btn-icon{padding-inline:16px}.desk-form .btn{flex:1 1 100%}:root{--fs-h1:clamp(2rem,9vw,2.35rem)}}
+    @media(max-width:480px){.nav-item{letter-spacing:.08em}.hero-inner{padding-top:104px}.hero-role{letter-spacing:.03em}.hero-actions .btn,.desk-form .btn{padding:11px 22px;--hex:polygon(12px 0,calc(100% - 12px) 0,100% 50%,calc(100% - 12px) 100%,12px 100%,0 50%)}.hero-actions .btn{padding-inline:16px}.desk-form .btn{flex:1 1 100%}:root{--fs-h1:clamp(2rem,9vw,2.35rem)}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}html{scroll-behavior:auto}.bee-cursor{display:none!important}}
   `;
 
